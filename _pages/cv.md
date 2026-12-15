@@ -10,7 +10,7 @@ nav_order: 3
 <div class="nc-home nc-cv">
 <header class="nc-header nc-cv-page-header">
   <h1>CV</h1>
-  {% assign cv_pdf = site.static_files | where: "path", "/assets/pdf/Nicolas_Constant_CV_2pages.pdf" | first %}
+  {% assign cv_pdf = site.static_files | where: "path", "/assets/pdf/Nicolas_Constant_2026.pdf" | first %}
   {% if cv_pdf %}
   <a class="nc-cv-download" href="{{ cv_pdf.path | relative_url }}" download="Nicolas_Constant_CV.pdf"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a>
   {% endif %}
