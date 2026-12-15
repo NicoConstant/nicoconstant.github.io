@@ -1,0 +1,46 @@
+<header>
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm{% if site.navbar_fixed %} fixed-top{% endif %}" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand title font-weight-lighter" href="{{ '/' | relative_url }}" aria-label="Nicolas Constant, home"><span class="font-weight-bold">Nicolas</span> Constant</a>
+      <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+      <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav">
+        <ul class="navbar-nav navbar-menu-list flex-nowrap">
+          <li class="nav-item{% if page.url == '/about/' %} active{% endif %}">
+            <a class="nav-link" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+          </li>
+          <li class="nav-item{% if page.url contains '/blog/' %} active{% endif %}">
+            <a class="nav-link" href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+          </li>
+          {% assign cv_page = site.pages | where: 'permalink', '/cv/' | first %}
+          {% if cv_page and cv_page.nav %}
+          <li class="nav-item{% if page.url == '/cv/' %} active{% endif %}">
+            <a class="nav-link" href="{{ '/cv/' | relative_url }}"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>CV</a>
+          </li>
+          {% endif %}
+          {% if site.search_enabled %}
+          <li class="nav-item">
+            <button id="search-toggle" type="button" title="Search" aria-label="Open search"><span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span></button>
+          </li>
+          {% endif %}
+          {% if site.enable_darkmode %}
+          <li class="toggle-container">
+            <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme">
+              <i class="fa-half-sun-moon" id="light-toggle-system"></i>
+              <i class="fa-solid fa-moon" id="light-toggle-dark"></i>
+              <i class="fa-solid fa-sun" id="light-toggle-light"></i>
+            </button>
+          </li>
+          {% endif %}
+        </ul>
+      </div>
+    </div>
+  </nav>
+  {% if site.enable_progressbar %}
+  <progress id="progress" value="0"><div class="progress-container"><span class="progress-bar"></span></div></progress>
+  {% endif %}
+</header>

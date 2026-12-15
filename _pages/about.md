@@ -1,52 +1,55 @@
 ---
 layout: default
-title: about
-permalink: /
-nav: false
+title: About
+permalink: /about/
+nav: true
+nav_order: 1
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}?v=2">
-<div class="nc-home">
-<section class="nc-intro" aria-labelledby="nc-name">
-  <header class="nc-header">
-    <h1 id="nc-name"><strong>Nicolas</strong> Constant</h1>
-    <p class="nc-subtitle">Talent Lead at Kog · AI &amp; Technical Recruiting · Paris, France</p>
-  </header>
-  <div class="nc-grid">
-    <div class="nc-bio">
-<p>I'm a Talent Lead at <a href="https://kog.ai">Kog</a>, an AI startup based in Paris, where I specialize in recruiting GPU Engineers, Research Engineers and Compiler Engineers.</p>
-<p>I work closely with our engineering and research teams to understand the technical challenges behind each hire, identify exceptional talent and build relationships with candidates across highly specialized technical communities.</p>
-<p>I believe great recruiting starts with trust. I take the time to understand candidates' motivations, prepare them for interviews, address their concerns and provide honest, detailed feedback, regardless of the outcome.</p>
-<p>Beyond hiring, I'm interested in how AI companies build their technical teams from the ground up and how recruiters can become genuine partners to founders and engineering leaders.</p>
-    </div>
-    <figure class="nc-portrait">
-      <img src="{{ '/assets/img/nicolas-constant.jpg' | relative_url }}" alt="Nicolas Constant" width="640" height="800">
-    </figure>
-  </div>
+<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}?v=3">
+<div class="nc-home nc-about">
+<header class="nc-header">
+  <h1>About me</h1>
+</header>
+<section class="nc-section nc-first-section">
+  <h2>My journey</h2>
+  <p>I started my career in business development at GES, where I had the opportunity to lead a team of 25 people during my apprenticeship.</p>
+  <p>After two years, I felt I had achieved everything I could in that role and started looking for a new challenge. During my job search, I came across a recruitment agency. I was drawn to the human side of recruitment and the opportunity to build relationships rather than focus primarily on sales.</p>
+  <p>I decided to give recruitment a try in 2019, and I've been in the profession ever since.</p>
+  <p>My first experiences in recruitment were in consulting and interim management, where I worked with companies facing different hiring challenges.</p>
+  <p>In 2022, I wanted to move into the tech industry. A friend working at Urban Linker had told me a lot about the team's culture and the agency's reputation within the startup ecosystem. It was the only company I interviewed with.</p>
+  <p>At Urban Linker, I worked with startup and scale-up founders on technical and commercial hires. I managed the entire recruitment process, from developing new business relationships to finding candidates and closing offers. I stayed in touch with both clients and candidates after the hire, throughout the guarantee period, to make sure everything was going well on both sides.</p>
+  <p>Those years taught me how much of a difference genuine relationships with candidates can make.</p>
 </section>
 <section class="nc-section">
-  <h2>What I write about</h2>
-<p>I started this blog to document my day-to-day experience recruiting in AI.</p>
-<p>Writing gives me an opportunity to reflect on the challenges I face, share what I learn along the way and keep track of how my approach to recruiting evolves over time.</p>
-<p>It's also a way to explore how AI hiring itself is changing and what that means for the people building technical teams.</p>
-<p>Everything I share here reflects my own experiences, observations and opinions. These articles are personal reflections, not universal truths, and my perspective will naturally evolve as I continue to learn.</p>
+  <h2>From agency recruiting to Kog</h2>
+  <p>Throughout my time in agency recruitment, Kog was the only client I could genuinely see myself joining if the opportunity ever came up.</p>
+  <p>I was interested in AI, excited about what the team was building, and had developed a relationship of trust with the founder. I was also drawn to the team's high standards. Recruiting for Kog pushed me outside my comfort zone, and I saw an opportunity to become a much better recruiter.</p>
+  <p>Agency recruitment had taught me a lot, but I sometimes found it frustrating to work with clients who lacked transparency or didn't treat external recruiters as genuine partners.</p>
+  <p>Joining Kog gave me the opportunity to build a recruitment function from scratch and shape the hiring process from within.</p>
+  <p>At Urban Linker, LinkedIn Recruiter had been my primary sourcing tool. At Kog, I had to rethink that approach entirely. Finding highly specialized engineers and researchers meant exploring technical communities, discovering new sourcing channels and learning how to identify talent beyond traditional professional networks.</p>
+  <p>I also had to build Kog's employer brand, increase the company's visibility and establish its presence within these communities. LinkedIn became primarily a communication channel rather than a sourcing tool.</p>
+  <p>Building the recruitment function from the ground up has been one of the most formative experiences of my career.</p>
 </section>
-{% if site.posts.size > 0 %}
-<section class="nc-section nc-articles">
-  <h2>Latest articles</h2>
-  {% for post in site.posts limit:3 %}
-  <article class="nc-article">
-    <p class="nc-date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time> · {{ post.content | number_of_words | divided_by: 200 | plus: 1 }} min read</p>
-    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-    {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
-  </article>
-  {% endfor %}
-  <a class="nc-all" href="{{ '/blog/' | relative_url }}">View all articles &rarr;</a>
+<section class="nc-section">
+  <h2>My approach to recruiting</h2>
+  <p>I spend a lot of time preparing my interviews. I want candidates to leave our first conversation with a clear understanding of the company, the team, the technical challenges and what joining us would actually mean for them.</p>
+  <p>I regularly refine how I present these opportunities, taking into account what engineers and researchers are looking for in their next role.</p>
+  <p>At Kog, hiring needs aren't always fully defined when we start recruiting. My job is to ask the right questions to establish an initial direction, then refine the search as we learn more. This involves regular discussions with the technical team, reviewing profiles together and using interview feedback to better understand what we're looking for.</p>
+  <p>Throughout the hiring process, I make myself available to candidates, help them prepare for interviews, address their concerns and provide detailed feedback, even when we decide not to move forward.</p>
+  <p>I also enjoy meeting people through technical communities and informal conversations, without necessarily having an immediate hiring opportunity in mind.</p>
 </section>
-{% endif %}
-<section class="nc-section nc-contact">
-  <h2>Get in touch</h2>
-  <p><a href="https://www.linkedin.com/in/nicolas-constant1/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a></p>
-  <p><a href="mailto:nicocnstnt78&#64;gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> nicocnstnt78&#64;gmail.com</a></p>
+<section class="nc-section">
+  <h2>What I believe in</h2>
+  <p>I believe recruiters have a responsibility to understand what they recruit for. You don't need to be an engineer to recruit engineers, but you need to be curious, willing to learn and genuinely interested in their work.</p>
+  <p>What frustrates me most about our profession is how easily the human side of recruitment can be overlooked. Unanswered messages, generic approaches and interviews without feedback can damage the trust candidates place in recruiters.</p>
+  <p>Honesty, transparency and kindness should be fundamental to our profession. Candidates deserve to be treated with respect, regardless of whether they are the right fit for a particular role.</p>
+  <p>I want candidates to feel that our conversations were worth their time, even if they never end up joining the company.</p>
+</section>
+<section class="nc-section">
+  <h2>Beyond recruiting</h2>
+  <p>Outside of work, I'm passionate about sports, particularly tennis and football. I'm also a big fan of TV series and anime.</p>
+  <p>I'm competitive by nature and enjoy challenging myself. I like setting goals, working towards them and seeing how much progress I can make. I'm motivated by success, but equally by the opportunity to keep learning and improving.</p>
+  <p>I'm a sociable person who genuinely enjoys meeting new people. I value respect and transparency, and I take my commitments seriously, both in my professional and personal life.</p>
 </section>
 </div>
