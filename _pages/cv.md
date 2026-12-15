@@ -6,7 +6,7 @@ nav: true
 nav_order: 3
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}?v=6">
+<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}?v=7">
 <div class="nc-home nc-cv">
 <header class="nc-header">
   <h1>CV</h1>

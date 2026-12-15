@@ -129,3 +129,22 @@ html[data-theme=dark] .nc-home {
   .nc-home.nc-cv .nc-job-heading { grid-template-columns: minmax(0,1fr); gap: 5px; }
   .nc-home.nc-cv .nc-job-heading .nc-job-date { text-align: left; white-space: normal; }
 }
+
+/* CV typography: clearly distinguish section, position, and mission levels. */
+.nc-home.nc-cv { font-size: 1rem; line-height: 1.75; }
+.nc-home.nc-cv .nc-header h1 { font-size: 2.75rem; line-height: 1.15; font-weight: 400; }
+.nc-home.nc-cv .nc-section h2 { font-size: 1.875rem; line-height: 1.25; font-weight: 600; margin-bottom: 28px; }
+.nc-home.nc-cv .nc-job-heading h3,
+.nc-home.nc-cv .nc-education h3 { font-size: 1.5rem; line-height: 1.3; font-weight: 600; }
+.nc-home.nc-cv .nc-job h4 { font-size: 1.125rem; line-height: 1.4; font-weight: 600; margin: 26px 0 12px; }
+.nc-home.nc-cv .nc-cv-list li,
+.nc-home.nc-cv .nc-tools dd { font-size: 1rem; }
+.nc-home.nc-cv .nc-tools dt { font-size: 1.0625rem; font-weight: 600; }
+.nc-home.nc-cv .nc-job-date,
+.nc-home.nc-cv .nc-job-heading .nc-job-location { font-size: .875rem; }
+@media(max-width:640px) {
+  .nc-home.nc-cv .nc-header h1 { font-size: 2.5rem; }
+  .nc-home.nc-cv .nc-section h2 { font-size: 1.625rem; margin-bottom: 22px; }
+  .nc-home.nc-cv .nc-job-heading h3,
+  .nc-home.nc-cv .nc-education h3 { font-size: 1.375rem; }
+}
