@@ -123,3 +123,10 @@ html[data-theme=dark] {
   [role="main"] .post-header h1.post-title { font-size: 2rem; }
   [role="main"] .post-content #markdown-content h2 { font-size: 1.4rem; margin-top: 2rem; padding-top: 1.5rem; }
 }
+
+/* Match the homepage article links and eliminate redundant year-only metadata. */
+html[data-theme=dark] { --nc-blog-title: #91bddf; }
+[role="main"] .post-list li a.post-title,
+[role="main"] .post-header h1.post-title { color: var(--nc-blog-title) !important; }
+[role="main"] .post-list li p:not(.post-meta):not(.post-tags) { color: var(--nc-blog-description) !important; }
+[role="main"] .post-tags:has(> a:only-child > i.fa-calendar) { display: none; }
