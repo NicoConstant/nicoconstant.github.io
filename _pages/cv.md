@@ -6,10 +6,14 @@ nav: true
 nav_order: 3
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}?v=7">
+<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}?v=8">
 <div class="nc-home nc-cv">
-<header class="nc-header">
+<header class="nc-header nc-cv-page-header">
   <h1>CV</h1>
+  {% assign cv_pdf = site.static_files | where: "path", "/assets/pdf/Nicolas_Constant_CV_2pages.pdf" | first %}
+  {% if cv_pdf %}
+  <a class="nc-cv-download" href="{{ cv_pdf.path | relative_url }}" download="Nicolas_Constant_CV.pdf"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a>
+  {% endif %}
 </header>
 
 <section class="nc-section nc-first-section">
@@ -23,7 +27,9 @@ nav_order: 3
 <h4>Talent Acquisition &amp; Strategy</h4>
 <ul class="nc-cv-list">
   <li><strong>Built the in-house recruitment function from scratch</strong>, implementing the ATS (Ashby), structured interview processes, scorecards and feedback workflows.</li>
-  <li>Completed <strong>9 recruitments in-house</strong>, including 7 permanent hires and 2 freelance engagements, bringing the total for Kog to <strong>16 recruitments</strong> across agency and in-house roles.</li>
+  <li>Completed <strong>16 recruitments for Kog</strong> across agency and in-house roles (11 permanent, 5 freelance). All <strong>11 permanent offers</strong> were accepted.</li>
+  <li>Completed <strong>9 recruitments in-house</strong> (7 permanent, 2 freelance), with 6 sourced through outbound search (67%).</li>
+  <li>Closed permanent hiring processes in <strong>23 days on average</strong> across 7 in-house hires.</li>
   <li>Lead highly specialized searches for GPU Engineers, Research Engineers and Compiler Engineers.</li>
   <li>Developed sourcing strategies across GitHub, research publications and specialist technical communities, including GPU MODE.</li>
   <li>Partner directly with the founder and engineering teams to define hiring needs, refine selection criteria and design technical assessments.</li>

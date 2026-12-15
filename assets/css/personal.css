@@ -148,3 +148,12 @@ html[data-theme=dark] .nc-home {
   .nc-home.nc-cv .nc-job-heading h3,
   .nc-home.nc-cv .nc-education h3 { font-size: 1.375rem; }
 }
+
+/* CV PDF download: display only when the approved PDF is present. */
+.nc-home.nc-cv .nc-cv-page-header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 36px; }
+.nc-home.nc-cv .nc-cv-page-header h1 { margin: 0; }
+.nc-home.nc-cv .nc-cv-download { display: inline-flex; gap: .55em; align-items: center; padding: 8px 14px; border: 1px solid var(--nc-rule); border-radius: 4px; font-size: .95rem; line-height: 1.5; text-decoration: none; }
+.nc-home.nc-cv .nc-cv-download:hover { border-color: var(--nc-link); text-decoration: underline; }
+@media(max-width:640px) {
+  .nc-home.nc-cv .nc-cv-page-header { margin-bottom: 26px; }
+}
