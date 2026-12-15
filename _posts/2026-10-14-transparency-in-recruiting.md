@@ -5,7 +5,7 @@ date: 2026-10-14 12:00:00 +0200
 description: How transparency, honest feedback and continuous communication with candidates have shaped my approach to recruiting and closing offers at Kog.
 ---
 
-*Originally published on LinkedIn on October 14, 2026.*
+*Originally published on LinkedIn.*
 
 Recruitment is a profession where we can learn a lot from each other. Every recruiter develops their own methods, tests different approaches, and learns from experience. Sharing those methods gives others the chance to try them, adapt them, and share what they learn in return.
 
