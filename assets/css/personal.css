@@ -20,3 +20,42 @@
 html[data-theme=dark] footer{background:var(--global-bg-color)!important;color:var(--global-text-color-light)!important;border-top:1px solid var(--global-divider-color)}
 html[data-theme=dark] footer a{color:var(--global-text-color-light)!important}
 @media(max-width:640px){.nc-home{padding-top:12px}.nc-home .nc-grid{grid-template-columns:1fr;gap:22px}.nc-home .nc-portrait{grid-row:1;justify-self:start;max-width:210px}.nc-home .nc-section{margin-top:25px;padding-top:22px}}
+
+/* Homepage typography and spacing */
+.nc-home {
+  --nc-heading: #385e78;
+  --nc-copy: #424a52;
+  --nc-muted: #596671;
+  --nc-rule: #d7dce1;
+  --nc-link: #23648f;
+  padding-top: 40px;
+  padding-bottom: 56px;
+  line-height: 1.8;
+}
+html[data-theme=dark] .nc-home {
+  --nc-heading: #8fb4d0;
+  --nc-copy: #c9cdd2;
+  --nc-muted: #a4aeb9;
+  --nc-rule: #3c4650;
+  --nc-link: #91bddf;
+}
+.nc-home .nc-header h1 { margin-bottom: 18px; }
+.nc-home .nc-header .nc-subtitle { color: var(--nc-muted); margin: 0 0 36px; }
+.nc-home .nc-grid { gap: 42px; }
+.nc-home .nc-bio p, .nc-home .nc-section p { color: var(--nc-copy); margin-bottom: 19px; }
+.nc-home .nc-bio p:last-child, .nc-home .nc-section p:last-child { margin-bottom: 0; }
+.nc-home .nc-section { border-top: 1px solid var(--nc-rule); margin-top: 46px; padding-top: 32px; }
+.nc-home .nc-section h2 { color: var(--nc-heading); font-weight: 500; font-size: 1.55rem; margin-bottom: 24px; }
+.nc-home a { color: var(--nc-link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.nc-home .nc-article { border-bottom-color: var(--nc-rule); padding-bottom: 22px; margin-bottom: 20px; }
+.nc-home .nc-article h3 { margin-bottom: 12px; }
+.nc-home .nc-section .nc-date { color: var(--nc-muted); margin-bottom: 10px; }
+.nc-home .nc-contact p { margin-bottom: 12px; }
+@media(max-width:640px) {
+  .nc-home { padding-top: 20px; padding-bottom: 36px; }
+  .nc-home .nc-header h1 { margin-bottom: 12px; }
+  .nc-home .nc-header .nc-subtitle { margin-bottom: 25px; }
+  .nc-home .nc-grid { gap: 24px; }
+  .nc-home .nc-section { margin-top: 32px; padding-top: 24px; }
+  .nc-home .nc-section h2 { margin-bottom: 18px; }
+}

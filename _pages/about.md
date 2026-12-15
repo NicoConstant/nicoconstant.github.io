@@ -6,7 +6,7 @@ nav: true
 nav_order: 0
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}?v=2">
 <div class="nc-home">
 <section class="nc-intro" aria-labelledby="nc-name">
   <header class="nc-header">
