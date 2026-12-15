@@ -97,3 +97,8 @@ html[data-theme=dark] .nc-home {
   .nc-cv .nc-cv-columns { grid-template-columns: minmax(0,1fr); gap: 24px; }
   .nc-cv .nc-cv-columns > div + div { border-left: 0; border-top: 1px solid var(--nc-rule); padding: 24px 0 0; }
 }
+
+/* Center each professional experience heading and its dates. */
+.nc-home.nc-cv .nc-job > h3,
+.nc-home.nc-cv .nc-job > .nc-job-date { text-align: center; }
+.nc-home.nc-cv .nc-job > .nc-job-date { margin-bottom: 24px; }
