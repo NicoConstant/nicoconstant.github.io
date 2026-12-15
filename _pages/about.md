@@ -2,8 +2,7 @@
 layout: default
 title: about
 permalink: /
-nav: true
-nav_order: 0
+nav: false
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}?v=2">
