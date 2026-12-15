@@ -98,7 +98,34 @@ html[data-theme=dark] .nc-home {
   .nc-cv .nc-cv-columns > div + div { border-left: 0; border-top: 1px solid var(--nc-rule); padding: 24px 0 0; }
 }
 
-/* Center each professional experience heading and its dates. */
-.nc-home.nc-cv .nc-job > h3,
-.nc-home.nc-cv .nc-job > .nc-job-date { text-align: center; }
-.nc-home.nc-cv .nc-job > .nc-job-date { margin-bottom: 24px; }
+/* CV experience headers: left-aligned roles, right-aligned dates. */
+.nc-home.nc-cv .nc-job-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 20px;
+  row-gap: 4px;
+  margin-bottom: 22px;
+}
+.nc-home.nc-cv .nc-job-heading h3 {
+  font-size: 1.28rem;
+  font-weight: 600;
+  margin: 0;
+  text-align: left;
+}
+.nc-home.nc-cv .nc-job-heading .nc-job-date {
+  text-align: right;
+  margin: 0;
+  white-space: nowrap;
+}
+.nc-home.nc-cv .nc-job-heading .nc-job-location {
+  grid-column: 1 / -1;
+  font-size: .88rem;
+  color: var(--nc-muted);
+  margin: 0;
+}
+.nc-home.nc-cv .nc-job .nc-cv-list strong { font-weight: 600; }
+@media(max-width:640px) {
+  .nc-home.nc-cv .nc-job-heading { grid-template-columns: minmax(0,1fr); gap: 5px; }
+  .nc-home.nc-cv .nc-job-heading .nc-job-date { text-align: left; white-space: normal; }
+}
