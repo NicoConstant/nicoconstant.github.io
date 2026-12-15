@@ -3,6 +3,10 @@ layout: about
 title: about
 permalink: /
 subtitle: Talent Lead at Kog · AI & Technical Recruiting · Paris, France
+profile:
+  align: right
+  image: nicolas-constant.jpg
+  image_circular: false
 selected_papers: false
 social: true
 announcements:
