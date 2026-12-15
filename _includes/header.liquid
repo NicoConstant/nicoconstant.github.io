@@ -16,12 +16,10 @@
           <li class="nav-item{% if page.url contains '/blog/' %} active{% endif %}">
             <a class="nav-link" href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
           </li>
-          {% assign cv_page = site.pages | where: 'permalink', '/cv/' | first %}
-          {% if cv_page and cv_page.nav %}
+
           <li class="nav-item{% if page.url == '/cv/' %} active{% endif %}">
             <a class="nav-link" href="{{ '/cv/' | relative_url }}"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>CV</a>
           </li>
-          {% endif %}
           {% if site.search_enabled %}
           <li class="nav-item">
             <button id="search-toggle" type="button" title="Search" aria-label="Open search"><span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span></button>

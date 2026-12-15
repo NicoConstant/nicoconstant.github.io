@@ -66,3 +66,34 @@ html[data-theme=dark] .nc-home {
 @media(max-width:640px) {
   .nc-home.nc-about .nc-header h1 { margin-bottom: 26px; }
 }
+
+/* CV: shared personal site typography with company metrics and experience blocks. */
+.nc-home.nc-cv .nc-header h1 { margin-bottom: 36px; }
+.nc-home.nc-cv .nc-first-section { border-top: 0; margin-top: 0; padding-top: 0; }
+.nc-cv h3 { font-size: 1.18rem; font-weight: 500; margin: 0 0 10px; }
+.nc-cv h4 { font-size: 1rem; font-weight: 500; color: var(--nc-heading); margin: 22px 0 10px; }
+.nc-cv .nc-metric-group + .nc-metric-group { margin-top: 30px; padding-top: 25px; border-top: 1px solid var(--nc-rule); }
+.nc-cv .nc-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.nc-cv .nc-metric { border: 1px solid var(--nc-rule); border-radius: 4px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.nc-cv .nc-metric-value { font-size: clamp(1.7rem, 3.5vw, 2.1rem); color: var(--nc-heading); font-weight: 500; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.nc-cv .nc-metric-label { font-size: .92rem; color: var(--nc-copy); line-height: 1.5; }
+.nc-home.nc-cv .nc-metric-note { font-size: .93rem; margin: 15px 0 0; }
+.nc-cv .nc-job + .nc-job { border-top: 1px solid var(--nc-rule); margin-top: 30px; padding-top: 26px; }
+.nc-home.nc-cv .nc-job-date { font-size: .88rem; color: var(--nc-muted); margin: 0 0 16px; }
+.nc-cv .nc-cv-list { list-style: disc; margin: 0 0 18px; padding-left: 1.3em; }
+.nc-cv .nc-cv-list li { color: var(--nc-copy); margin-bottom: 7px; padding-left: .15em; }
+.nc-cv .nc-cv-list li::marker { color: var(--nc-muted); }
+.nc-cv .nc-education + .nc-education { margin-top: 24px; }
+.nc-cv .nc-cv-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; }
+.nc-cv .nc-cv-columns > div + div { border-left: 1px solid var(--nc-rule); padding-left: 30px; }
+.nc-home.nc-cv .nc-cv-subsection { margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--nc-rule); }
+.nc-cv .nc-tools { margin: 0; }
+.nc-cv .nc-tools dt { font-weight: 500; font-size: .95rem; color: var(--nc-heading); margin: 0 0 4px; }
+.nc-cv .nc-tools dd { color: var(--nc-copy); margin: 0 0 14px; }
+@media(max-width:640px) {
+  .nc-home.nc-cv .nc-header h1 { margin-bottom: 26px; }
+  .nc-cv .nc-metric { padding: 13px 12px; }
+  .nc-cv .nc-metrics { gap: 8px; }
+  .nc-cv .nc-cv-columns { grid-template-columns: minmax(0,1fr); gap: 24px; }
+  .nc-cv .nc-cv-columns > div + div { border-left: 0; border-top: 1px solid var(--nc-rule); padding: 24px 0 0; }
+}
